@@ -1,0 +1,6 @@
+Is this about DB connection? → database.py
+Is this about table structure? → models.py
+Is this about input validation? → schemas.py
+Is this about authentication? → auth.py
+Is this about handling request URL? → routes/
+Is this about app startup? → main.py
